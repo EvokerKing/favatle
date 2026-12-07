@@ -389,21 +389,6 @@ export const DAYS = {
 			{name: "", value: "", alt: [""]},
 		]
 	},
-	"2026-12-14": {
-		title: "",
-		items: [
-			{name: "", value: "", alt: [""]},
-			{name: "", value: "", alt: [""]},
-			{name: "", value: "", alt: [""]},
-			{name: "", value: "", alt: [""]},
-			{name: "", value: "", alt: [""]},
-			{name: "", value: "", alt: [""]},
-			{name: "", value: "", alt: [""]},
-			{name: "", value: "", alt: [""]},
-			{name: "", value: "", alt: [""]},
-			{name: "", value: "", alt: [""]},
-		]
-	},
 	"2027-01-04": {
 		title: "",
 		items: [
