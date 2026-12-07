@@ -1,192 +1,867 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TopTen</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
+
 <style>
 :root{
-  --ink:#08202a; --deep:#0f3646; --teal:#154456; --sky:#75adc0;
-  --gold:#ffc83d; --mint:#6ee7a8; --coral:#ff6b6b; --text:#eaf6fa;
+  --ink:#08202a;
+  --deep:#0f3646;
+  --teal:#154456;
+  --sky:#75adc0;
+  --gold:#ffc83d;
+  --mint:#6ee7a8;
+  --coral:#ff6b6b;
+  --text:#eaf6fa;
 }
+
 *{box-sizing:border-box}
+
 body{
-  margin:0; min-height:100vh; color:var(--text);
-  font-family:'DM Sans',system-ui,sans-serif; text-transform:uppercase; letter-spacing:.04em;
+  margin:0;
+  min-height:100vh;
+  color:var(--text);
+  font-family:'DM Sans',system-ui,sans-serif;
+  text-transform:uppercase;
+  letter-spacing:.04em;
   background:
-    radial-gradient(circle at 20% -10%, #1d5a70 0%, transparent 50%),
-    radial-gradient(circle at 100% 110%, #1a4b5e 0%, transparent 45%),
+    radial-gradient(circle at 20% -10%,#1d5a70 0%,transparent 50%),
+    radial-gradient(circle at 100% 110%,#1a4b5e 0%,transparent 45%),
     var(--ink);
 }
-main{max-width:480px; margin:auto; padding:20px 16px 40px}
 
-header{text-align:center; padding:8px 0 18px}
-header h1{
-  margin:0; font-family:'Anton',Impact,sans-serif; font-weight:400;
-  font-size:4.2rem; line-height:1; letter-spacing:.02em;
-  color:var(--gold); text-shadow:0 4px 0 #b3861a, 0 10px 24px rgba(0,0,0,.45);
+main{
+  max-width:480px;
+  margin:auto;
+  padding:20px 16px 40px;
 }
-header h1 span{color:var(--text); text-shadow:0 4px 0 var(--teal), 0 10px 24px rgba(0,0,0,.45)}
+
+header{
+  text-align:center;
+  padding:8px 0 18px;
+}
+
+header h1{
+  margin:0;
+  font-family:'Anton',Impact,sans-serif;
+  font-weight:400;
+  font-size:4.2rem;
+  line-height:1;
+  letter-spacing:.02em;
+  color:var(--gold);
+  text-shadow:0 4px 0 #b3861a,0 10px 24px rgba(0,0,0,.45);
+}
+
+header h1 span{
+  color:var(--text);
+  text-shadow:0 4px 0 var(--teal),0 10px 24px rgba(0,0,0,.45);
+}
 
 #title{
-  margin:0 0 18px; text-align:center; font-size:1.05rem; font-weight:700;
-  color:var(--sky); letter-spacing:.08em;
+  margin:0 0 14px;
+  text-align:center;
+  font-size:1.05rem;
+  font-weight:700;
+  color:var(--sky);
+  letter-spacing:.08em;
 }
 
-#list{display:grid; gap:8px; margin-bottom:20px}
+/* ARCHIVE */
+
+.archive{
+  margin-bottom:18px;
+}
+
+.archive label{
+  display:block;
+  text-align:center;
+  font-size:.72rem;
+  color:var(--sky);
+  margin-bottom:7px;
+  font-weight:700;
+  letter-spacing:.12em;
+}
+
+#archiveSelect{
+  display:block;
+  width:100%;
+  padding:12px;
+  border-radius:12px;
+  border:2px solid var(--teal);
+  background:var(--deep);
+  color:var(--text);
+  font:inherit;
+  font-size:14px;
+  letter-spacing:.04em;
+  outline:none;
+  cursor:pointer;
+}
+
+#archiveSelect:focus{
+  border-color:var(--gold);
+}
+
+#archiveLabel{
+  display:block;
+  text-align:center;
+  font-size:.7rem;
+  color:var(--gold);
+  margin-top:7px;
+  min-height:1em;
+}
+
+#list{
+  display:grid;
+  gap:8px;
+  margin-bottom:20px;
+}
+
 .slot{
-  display:grid; grid-template-columns:44px 1fr auto; align-items:center; gap:12px;
-  padding:10px 14px 10px 10px; border-radius:12px; min-height:52px;
-  background:var(--deep); border:1px solid rgba(117,173,192,.25);
+  display:grid;
+  grid-template-columns:44px 1fr auto;
+  align-items:center;
+  gap:12px;
+  padding:10px 14px 10px 10px;
+  border-radius:12px;
+  min-height:52px;
+  background:var(--deep);
+  border:1px solid rgba(117,173,192,.25);
   font-weight:700;
 }
+
 .rank{
-  font-family:'Anton',Impact,sans-serif; font-size:1.5rem; text-align:center;
-  color:var(--sky); opacity:.8;
+  font-family:'Anton',Impact,sans-serif;
+  font-size:1.5rem;
+  text-align:center;
+  color:var(--sky);
+  opacity:.8;
 }
-.name{overflow-wrap:anywhere}
-.value{font-size:.85rem; color:var(--sky)}
+
+.name{
+  overflow-wrap:anywhere;
+}
+
+.value{
+  font-size:.85rem;
+  color:var(--sky);
+}
+
 .slot.hidden .name{
-  height:10px; border-radius:5px; width:60%;
-  background:repeating-linear-gradient(90deg, rgba(117,173,192,.25) 0 10px, transparent 10px 16px);
+  height:10px;
+  border-radius:5px;
+  width:60%;
+  background:repeating-linear-gradient(
+    90deg,
+    rgba(117,173,192,.25) 0 10px,
+    transparent 10px 16px
+  );
 }
-.slot.hit{background:linear-gradient(90deg,#1c6b4c,#238a60); border-color:var(--mint); color:#fff}
-.slot.hit .rank{color:var(--gold); opacity:1}
-.slot.hit .value{color:var(--mint)}
-.slot.miss{background:#3a1d26; border-color:rgba(255,107,107,.45); color:#ffd7d7}
-.slot.miss .rank{color:var(--coral)}
-.slot.miss .value{color:#ff9d9d}
-.slot:nth-child(1).hit .rank{font-size:1.9rem}
-.slot.pop{animation:pop .45s cubic-bezier(.2,1.6,.4,1)}
-@keyframes pop{0%{transform:scale(.9);filter:brightness(2)}100%{transform:scale(1);filter:none}}
 
-.entry{display:flex; gap:8px}
+.slot.hit{
+  background:linear-gradient(90deg,#1c6b4c,#238a60);
+  border-color:var(--mint);
+  color:#fff;
+}
+
+.slot.hit .rank{
+  color:var(--gold);
+  opacity:1;
+}
+
+.slot.hit .value{
+  color:var(--mint);
+}
+
+.slot.miss{
+  background:#3a1d26;
+  border-color:rgba(255,107,107,.45);
+  color:#ffd7d7;
+}
+
+.slot.miss .rank{
+  color:var(--coral);
+}
+
+.slot.miss .value{
+  color:#ff9d9d;
+}
+
+.slot:nth-child(1).hit .rank{
+  font-size:1.9rem;
+}
+
+.slot.pop{
+  animation:pop .45s cubic-bezier(.2,1.6,.4,1);
+}
+
+@keyframes pop{
+  0%{transform:scale(.9);filter:brightness(2)}
+  100%{transform:scale(1);filter:none}
+}
+
+/* INPUT */
+
+.entry{
+  display:flex;
+  gap:8px;
+}
+
 input[type="text"]{
-  flex:1; min-width:0; padding:14px; font:inherit; font-size:16px; color:var(--text);
-  background:var(--deep); border:2px solid var(--teal); border-radius:12px; outline:none;
-  text-transform:uppercase; letter-spacing:.04em;
+  flex:1;
+  min-width:0;
+  padding:14px;
+  font:inherit;
+  font-size:16px;
+  color:var(--text);
+  background:var(--deep);
+  border:2px solid var(--teal);
+  border-radius:12px;
+  outline:none;
+  text-transform:uppercase;
+  letter-spacing:.04em;
 }
-input[type="text"]::placeholder{color:#6f9aaa}
-input[type="text"]:focus{border-color:var(--gold)}
+
+input[type="text"]::placeholder{
+  color:#6f9aaa;
+}
+
+input[type="text"]:focus{
+  border-color:var(--gold);
+}
+
 button{
-  padding:14px 22px; font:inherit; font-size:16px; font-weight:700; letter-spacing:.06em;
-  background:var(--gold); color:var(--ink); border:none; border-radius:12px; cursor:pointer;
-  box-shadow:0 4px 0 #b3861a; transition:transform .08s, box-shadow .08s;
+  padding:14px 22px;
+  font:inherit;
+  font-size:16px;
+  font-weight:700;
+  letter-spacing:.06em;
+  background:var(--gold);
+  color:var(--ink);
+  border:none;
+  border-radius:12px;
+  cursor:pointer;
+  box-shadow:0 4px 0 #b3861a;
+  transition:transform .08s,box-shadow .08s;
 }
+
 button:hover{filter:brightness(1.06)}
-button:active{transform:translateY(3px); box-shadow:0 1px 0 #b3861a}
-button:focus-visible,input:focus-visible{outline:3px solid var(--sky); outline-offset:2px}
-.entry.shake{animation:shake .35s}
-@keyframes shake{20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
 
-#strikes{display:flex; justify-content:center; gap:10px; margin-top:20px}
-.pip{
-  width:22px; height:22px; border-radius:50%;
-  border:2px solid var(--sky); background:transparent; transition:background .2s, border-color .2s, transform .2s;
+button:active{
+  transform:translateY(3px);
+  box-shadow:0 1px 0 #b3861a;
 }
-.pip.on{background:var(--coral); border-color:var(--coral); transform:scale(1.1)}
 
-#info{text-align:center; margin:14px 0 0; font-weight:700; color:var(--sky); min-height:1.4em}
+button:focus-visible,
+input:focus-visible{
+  outline:3px solid var(--sky);
+  outline-offset:2px;
+}
 
-@media (prefers-reduced-motion:reduce){
+.entry.shake{
+  animation:shake .35s;
+}
+
+@keyframes shake{
+  20%{transform:translateX(-8px)}
+  40%{transform:translateX(8px)}
+  60%{transform:translateX(-5px)}
+  80%{transform:translateX(5px)}
+}
+
+/* STRIKES */
+
+#strikes{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  margin-top:20px;
+}
+
+.pip{
+  width:22px;
+  height:22px;
+  border-radius:50%;
+  border:2px solid var(--sky);
+  background:transparent;
+  transition:background .2s,border-color .2s,transform .2s;
+}
+
+.pip.on{
+  background:var(--coral);
+  border-color:var(--coral);
+  transform:scale(1.1);
+}
+
+#info{
+  text-align:center;
+  margin:14px 0 0;
+  font-weight:700;
+  color:var(--sky);
+  min-height:1.4em;
+  font-size:.85rem;
+}
+
+@media(prefers-reduced-motion:reduce){
   .slot.pop,.entry.shake{animation:none}
 }
 </style>
 </head>
+
 <body>
 <main>
-  <header><h1>Top<span>Ten</span></h1></header>
+
+  <header>
+    <h1>Top<span>Ten</span></h1>
+  </header>
+
   <h2 id="title"></h2>
+
+  <!-- ARCHIVE -->
+  <div class="archive">
+    <label for="archiveSelect">GAME ARCHIVE</label>
+    <select id="archiveSelect"></select>
+    <span id="archiveLabel"></span>
+  </div>
+
   <div id="list"></div>
+
   <div class="entry" id="entry">
-    <input type="text" id="guess" placeholder="Type a guess..." autocomplete="off">
+    <input
+      type="text"
+      id="guess"
+      placeholder="Type a guess..."
+      autocomplete="off"
+      autocapitalize="off"
+      spellcheck="false"
+    >
     <button id="go">Guess</button>
   </div>
+
   <div id="strikes" aria-hidden="true"></div>
+
   <p id="info" aria-live="polite"></p>
+
 </main>
 
 <script type="module">
+
 import {DAYS} from "https://cdn.jsdelivr.net/gh/EvokerKing/favatle@master/list.js";
+
 const MAX_STRIKES = 5;
-const norm = s => s.toUpperCase().trim();
+
 const $ = id => document.getElementById(id);
 
+/* =========================
+   DATE AND ARCHIVE
+========================= */
+
 const day0 = new Date();
-const today = day0.getFullYear() + "-" +
-    String(day0.getMonth() + 1).padStart(2, "0") + "-" +
-    String(day0.getDate()).padStart(2, "0");
+
+const today =
+  day0.getFullYear() + "-" +
+  String(day0.getMonth()+1).padStart(2,"0") + "-" +
+  String(day0.getDate()).padStart(2,"0");
 
 const keys = Object.keys(DAYS).sort();
-const day = DAYS[today] || DAYS[keys[keys.length - 1]];
 
-let found = new Set(), tried = new Set(), strikes = 0, over = false, justFound = -1;
+let currentDate = DAYS[today] ? today : keys[keys.length-1];
 
-function el(tag, cls, text) {
-    const e = document.createElement(tag);
-    if (cls) e.className = cls;
-    if (text !== undefined) e.textContent = text;
-    return e;
-}
+let day;
 
-function draw() {
-    $("list").innerHTML = "";
-    day.items.forEach((item, pos) => {
-        const show = found.has(pos) || over;
-        const d = el("div", "slot" +
-            (found.has(pos) ? " hit" : over ? " miss" : " hidden") +
-            (pos === justFound ? " pop" : ""));
-        d.append(el("span", "rank", pos + 1));
-        d.append(el("span", "name", show ? item.name : ""));
-        d.append(el("span", "value", show ? item.value : ""));
-        $("list").append(d);
+function populateArchive(){
+
+  const select = $("archiveSelect");
+
+  select.innerHTML = "";
+
+  [...keys].reverse().forEach(date => {
+
+    const option = document.createElement("option");
+
+    option.value = date;
+
+    const d = new Date(date + "T12:00:00");
+
+    option.textContent = d.toLocaleDateString("en-US",{
+      month:"long",
+      day:"numeric",
+      year:"numeric"
     });
-    $("strikes").innerHTML = "";
-    for (let i = 0; i < MAX_STRIKES; i++) {
-        $("strikes").append(el("span", "pip" + (i < strikes ? " on" : "")));
+
+    if(date === currentDate){
+      option.selected = true;
     }
-    if (over) {
-        $("info").textContent = found.size === day.items.length
-            ? "Congratulations!"
-            : "Game over: " + found.size + "/" + day.items.length;
-    } else {
-        $("info").textContent = "Strikes: " + strikes + "/" + MAX_STRIKES;
-    }
-    justFound = -1;
+
+    select.append(option);
+
+  });
+
+  updateArchiveLabel();
+
 }
 
-function shake() {
-    const e = $("entry");
-    e.classList.remove("shake");
-    void e.offsetWidth;
-    e.classList.add("shake");
+function updateArchiveLabel(){
+
+  $("archiveLabel").textContent =
+    currentDate === today
+      ? "TODAY'S CHALLENGE"
+      : "ARCHIVED CHALLENGE";
+
 }
 
-function guess() {
-    if (over) return;
-    const g = norm($("guess").value);
-    $("guess").value = "";
-    $("guess").focus();
-    if (!g) return;
-    if (tried.has(g)) {
-        $("info").textContent = "Already guessed that. Strikes: " + strikes + "/" + MAX_STRIKES;
-        shake();
-        return;
+function loadDate(date){
+
+  if(!DAYS[date]) return;
+
+  currentDate = date;
+  day = DAYS[date];
+
+  found = new Set();
+  tried = new Set();
+  strikes = 0;
+  over = false;
+  justFound = -1;
+
+  $("title").textContent = day.title;
+
+  $("guess").value = "";
+  $("guess").disabled = false;
+  $("go").disabled = false;
+
+  $("archiveSelect").value = date;
+
+  updateArchiveLabel();
+
+  draw();
+
+}
+
+$("archiveSelect").addEventListener("change",e=>{
+  loadDate(e.target.value);
+});
+
+/* =========================
+   GAME STATE
+========================= */
+
+let found = new Set();
+let tried = new Set();
+let strikes = 0;
+let over = false;
+let justFound = -1;
+
+/* =========================
+   SMART NORMALIZATION
+========================= */
+
+// Handles:
+// - Upper/lowercase
+// - Accents
+// - Punctuation
+// - Extra spaces
+// - Common symbols
+
+function norm(s){
+
+  return String(s)
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g,"")
+    .toLowerCase()
+    .replace(/&/g," and ")
+    .replace(/[^a-z0-9]/g," ")
+    .trim()
+    .replace(/\s+/g," ");
+
+}
+
+// Also compare words without spaces.
+
+function compact(s){
+  return norm(s).replace(/\s/g,"");
+}
+
+/* =========================
+   FUZZY MATCHING
+========================= */
+
+// Damerau-Levenshtein distance.
+// Supports insertions, deletions,
+// substitutions and swapped letters.
+
+function distance(a,b){
+
+  const rows = a.length + 1;
+  const cols = b.length + 1;
+
+  const matrix = Array.from(
+    {length:rows},
+    ()=>Array(cols).fill(0)
+  );
+
+  for(let i=0;i<rows;i++) matrix[i][0] = i;
+  for(let j=0;j<cols;j++) matrix[0][j] = j;
+
+  for(let i=1;i<rows;i++){
+
+    for(let j=1;j<cols;j++){
+
+      const cost = a[i-1] === b[j-1] ? 0 : 1;
+
+      matrix[i][j] = Math.min(
+        matrix[i-1][j] + 1,
+        matrix[i][j-1] + 1,
+        matrix[i-1][j-1] + cost
+      );
+
+      // Adjacent transposition
+
+      if(
+        i > 1 &&
+        j > 1 &&
+        a[i-1] === b[j-2] &&
+        a[i-2] === b[j-1]
+      ){
+
+        matrix[i][j] = Math.min(
+          matrix[i][j],
+          matrix[i-2][j-2] + 1
+        );
+
+      }
+
     }
-    tried.add(g);
-    const n = day.items.findIndex(item => [item.name, ...(item.alt || [])].some(a => norm(a) === g));
-    if (n >= 0) { found.add(n); justFound = n; } else { strikes++; shake(); }
-    if (found.size === day.items.length || strikes >= MAX_STRIKES) over = true;
+
+  }
+
+  return matrix[a.length][b.length];
+
+}
+
+/* =========================
+   ANSWER MATCHING
+========================= */
+
+function getAnswers(){
+
+  return day.items.map((item,pos)=>({
+
+    pos,
+
+    name:item.name,
+
+    answers:[
+      item.name,
+      ...(item.alt || [])
+    ].map(norm).filter(Boolean)
+
+  }));
+
+}
+
+function findAnswer(guess){
+
+  const answers = getAnswers();
+
+  const normalized = norm(guess);
+  const compressed = compact(guess);
+
+  // FIRST: Exact match against name and alt.
+
+  const exact = answers.find(item =>
+    item.answers.includes(normalized)
+  );
+
+  if(exact){
+    return {
+      pos:exact.pos,
+      corrected:false
+    };
+  }
+
+  // SECOND: Ignore spacing differences.
+
+  const spacingMatch = answers.find(item =>
+    item.answers.some(a=>compact(a) === compressed)
+  );
+
+  if(spacingMatch){
+    return {
+      pos:spacingMatch.pos,
+      corrected:false
+    };
+  }
+
+  // THIRD: Intelligent spelling correction.
+
+  const results = [];
+
+  answers.forEach(item=>{
+
+    let best = Infinity;
+
+    item.answers.forEach(answer=>{
+
+      const target = compact(answer);
+
+      const d = distance(compressed,target);
+
+      best = Math.min(best,d);
+
+    });
+
+    const length = compressed.length;
+
+    // More conservative thresholds for short answers.
+
+    let threshold = 0;
+
+    if(length >= 4 && length <= 6) threshold = 1;
+    else if(length >= 7) threshold = 2;
+
+    if(best <= threshold){
+
+      results.push({
+        pos:item.pos,
+        distance:best
+      });
+
+    }
+
+  });
+
+  results.sort((a,b)=>a.distance-b.distance);
+
+  if(!results.length) return null;
+
+  // Only autocorrect if the best answer is clearly
+  // better than every competing answer.
+
+  const best = results[0];
+
+  const second = results[1];
+
+  if(
+    second &&
+    second.distance === best.distance
+  ){
+    return null;
+  }
+
+  return {
+    pos:best.pos,
+    corrected:true
+  };
+
+}
+
+/* =========================
+   DISPLAY
+========================= */
+
+function el(tag,cls,text){
+
+  const e = document.createElement(tag);
+
+  if(cls) e.className = cls;
+
+  if(text !== undefined) e.textContent = text;
+
+  return e;
+
+}
+
+function draw(){
+
+  $("list").innerHTML = "";
+
+  day.items.forEach((item,pos)=>{
+
+    const show = found.has(pos) || over;
+
+    const d = el(
+      "div",
+      "slot" +
+      (found.has(pos) ? " hit" : over ? " miss" : " hidden") +
+      (pos === justFound ? " pop" : "")
+    );
+
+    d.append(el("span","rank",pos+1));
+
+    d.append(el("span","name",show ? item.name : ""));
+
+    d.append(el("span","value",show ? item.value : ""));
+
+    $("list").append(d);
+
+  });
+
+  // Draw strikes
+
+  $("strikes").innerHTML = "";
+
+  for(let i=0;i<MAX_STRIKES;i++){
+
+    $("strikes").append(
+      el("span","pip" + (i < strikes ? " on" : ""))
+    );
+
+  }
+
+  // Game status
+
+  if(over){
+
+    $("info").textContent =
+      found.size === day.items.length
+        ? "Congratulations!"
+        : "Game over: " + found.size + "/" + day.items.length;
+
+    $("guess").disabled = true;
+    $("go").disabled = true;
+
+  }else{
+
+    $("info").textContent =
+      "Strikes: " + strikes + "/" + MAX_STRIKES;
+
+    $("guess").disabled = false;
+    $("go").disabled = false;
+
+  }
+
+  justFound = -1;
+
+}
+
+/* =========================
+   INPUT ANIMATION
+========================= */
+
+function shake(){
+
+  const e = $("entry");
+
+  e.classList.remove("shake");
+
+  void e.offsetWidth;
+
+  e.classList.add("shake");
+
+}
+
+/* =========================
+   GUESS HANDLER
+========================= */
+
+function guess(){
+
+  if(over) return;
+
+  const raw = $("guess").value.trim();
+
+  const g = norm(raw);
+
+  $("guess").value = "";
+
+  $("guess").focus();
+
+  if(!g) return;
+
+  // Already guessed?
+
+  if(tried.has(g)){
+
+    $("info").textContent =
+      "Already guessed that. Strikes: " +
+      strikes + "/" + MAX_STRIKES;
+
+    shake();
+
+    return;
+
+  }
+
+  tried.add(g);
+
+  // Find exact or autocorrected answer.
+
+  const result = findAnswer(raw);
+
+  if(result && !found.has(result.pos)){
+
+    found.add(result.pos);
+
+    justFound = result.pos;
+
     draw();
+
+    if(result.corrected){
+
+      $("info").textContent =
+        "Autocorrected to: " +
+        day.items[result.pos].name;
+
+    }
+
+  }else if(result && found.has(result.pos)){
+
+    $("info").textContent =
+      "Already found that answer!";
+
+    shake();
+
+  }else{
+
+    strikes++;
+
+    shake();
+
+    draw();
+
+  }
+
+  // Check game completion.
+
+  if(
+    found.size === day.items.length ||
+    strikes >= MAX_STRIKES
+  ){
+
+    over = true;
+
+    draw();
+
+  }
+
 }
 
-$("title").textContent = day.title;
-$("go").onclick = guess;
-$("guess").onkeydown = e => { if (e.key === "Enter") guess(); };
-draw();
+/* =========================
+   EVENT LISTENERS
+========================= */
+
+$("go").addEventListener("click",guess);
+
+$("guess").addEventListener("keydown",e=>{
+
+  if(e.key === "Enter") guess();
+
+});
+
+/* =========================
+   START GAME
+========================= */
+
+populateArchive();
+
+loadDate(currentDate);
+
 </script>
 </body>
 </html>
