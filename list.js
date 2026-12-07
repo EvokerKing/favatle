@@ -255,6 +255,126 @@ export const DAYS = {
 		]
 	},
 	"2026-12-11": {
+		title: "TOP 10 COUNTRIES WITH THE MOST RECORDED EARTHQUAKES",
+		items: [
+			{name: "INDONESIA", value: "2876", alt: ["INDO"]},
+			{name: "MEXICO", value: "2361", alt: ["MEX"]},
+			{name: "THE PHILIPPINES", value: "1452", alt: ["PHILIPPINES", "THE PHILLIPINES", "THE PHILLIPPINES", "PHILLIPINES", "PHILLIPPINES"]},
+			{name: "GUATEMALA", value: "1349", alt: ["GUATAMALA"]},
+			{name: "JAPAN", value: "1141", alt: ["THE PAN"]},
+			{name: "CHILE", value: "840", alt: ["CHILLY"]},
+			{name: "RUSSIA", value: "810", alt: ["RUSHA"]},
+			{name: "PANAMA", value: "587", alt: ["PANEMA"]},
+			{name: "CHINA", value: "575", alt: ["PEOPLE'S REPUBLIC OF CHINA"]},
+			{name: "PAPUA NEW GUINEA", value: "542", alt: ["PAPAU NEW GUINEA", "PAPUA NEW GUINAE", "PAPAU NEW GUINAE"]},
+		]
+	},
+	"2026-12-14": {
+		title: "TOP 10 LARGEST ISLANDS (SQ MI)",
+		items: [
+			{name: "GREENLAND", value: "814,080", alt: ["DENMARK", "GREEN LAND"]},
+			{name: "NEW GUINEA", value: "298,746", alt: ["PAPUA NEW GUINEA", "GUINEA", "GUINEA ISLAND"]},
+			{name: "BORNEO", value: "279,211", alt: ["BORENEO", "BORNEO ISLAND"]},
+			{name: "MADAGASCAR", value: "228,773", alt: ["MADEGASCAR", "MADAGASSCAR"]},
+			{name: "BAFFIN ISLAND", value: "195,832", alt: ["NUNAVUT", "BAFFIN]},
+			{name: "SUMATRA", value: "165,303", alt: ["INDONESIA"]},
+			{name: "HONSHU", value: "88,145", alt: ["JAPAN"]},
+			{name: "VICTORIA ISLAND", value: "84,630", alt: ["VICTORIA ISLAND"]},
+			{name: "GREAT BRITAIN", value: "84,415", alt: ["UK", "UNITED KINGDOM", "BRITAIN", "ENGLAND"]},
+			{name: "ELLESMERE ISLAND", value: "76,367", alt: ["ELLESMERE"]},
+		]
+	},
+	"2026-12-15": {
+		title: "TOP 10 RICHEST PEOPLE IN THE WORLD (FORBES)",
+		items: [
+			{name: "ELON MUSK", value: "$856B", alt: ["ELON", "SPACEX"]},
+			{name: "LARRY PAGE", value: "$257B", alt: ["PAGE"]},
+			{name: "SERGEY BRIN", value: "$237B", alt: ["SERGIE BRINN", "SERGEY BRINN"]},
+			{name: "JEFF BEZOS", value: "$224B", alt: ["JEFF BEZOSS"]},
+			{name: "MARK ZUCKERBERG", value: "$222B", alt: ["MARK ZUCK", "MARK ZUCKERBURG"]},
+			{name: "LARRY ELLISON", value: "$190B", alt: ["ELLISON"]},
+			{name: "BERNARD ARNAULT", value: "$171B", alt: ["BERNARD ARNALT"]},
+			{name: "JENSEN HUANG", value: "$154B", alt: ["JENSEN HAUNG"]},
+			{name: "WARREN BUFFET", value: "$149B", alt: ["RIP", "WARREN BUFFETT", "WARRENN BUFFET", "WARREN BUFFETT"]},
+			{name: "AMANCIO ORTEGA", value: "$148B", alt: ["AMANCIAO ORTEGA", "AMENCIO ORTEGA"]},
+		]
+	},
+	"2026-12-16": {
+		title: "",
+		items: [
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+		]
+	},
+	"2026-12-17": {
+		title: "",
+		items: [
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+		]
+	},
+	"2026-12-18": {
+		title: "",
+		items: [
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+		]
+	},
+	"2026-12-21": {
+		title: "",
+		items: [
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+		]
+	},
+	"2026-12-22": {
+		title: "",
+		items: [
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+		]
+	},
+	"2026-12-23": {
 		title: "",
 		items: [
 			{name: "", value: "", alt: [""]},
@@ -270,6 +390,156 @@ export const DAYS = {
 		]
 	},
 	"2026-12-14": {
+		title: "",
+		items: [
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+		]
+	},
+	"2027-01-04": {
+		title: "",
+		items: [
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+		]
+	},
+	"2027-01-05": {
+		title: "",
+		items: [
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+		]
+	},
+	"2027-01-06": {
+		title: "",
+		items: [
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+		]
+	},
+	"2027-01-07": {
+		title: "",
+		items: [
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+		]
+	},
+	"2027-01-08": {
+		title: "",
+		items: [
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+		]
+	},
+	"2027-01-11": {
+		title: "",
+		items: [
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+		]
+	},
+	"2027-01-12": {
+		title: "",
+		items: [
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+		]
+	},
+	"2027-01-13": {
+		title: "",
+		items: [
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+		]
+	},
+	"2027-01-14": {
+		title: "",
+		items: [
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+			{name: "", value: "", alt: [""]},
+		]
+	},
+	"2027-01-15": {
 		title: "",
 		items: [
 			{name: "", value: "", alt: [""]},
