@@ -1,5 +1,5 @@
 export const DAYS = {
-	"2026-11-16": {
+	"2026-12-06": {
 		title: "Top 10 most populous nations in the year 1850",
 		items: [
 			{name: "QING CHINA", value: "436,100,000", alt: ["CHINA", "QING", "QING EMPIRE", "CHINESE EMPIRE"]},
