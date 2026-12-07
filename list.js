@@ -276,7 +276,7 @@ export const DAYS = {
 			{name: "NEW GUINEA", value: "298,746", alt: ["PAPUA NEW GUINEA", "GUINEA", "GUINEA ISLAND"]},
 			{name: "BORNEO", value: "279,211", alt: ["BORENEO", "BORNEO ISLAND"]},
 			{name: "MADAGASCAR", value: "228,773", alt: ["MADEGASCAR", "MADAGASSCAR"]},
-			{name: "BAFFIN ISLAND", value: "195,832", alt: ["NUNAVUT", "BAFFIN]},
+			{name: "BAFFIN ISLAND", value: "195,832", alt: ["NUNAVUT", "BAFFIN"]},
 			{name: "SUMATRA", value: "165,303", alt: ["INDONESIA"]},
 			{name: "HONSHU", value: "88,145", alt: ["JAPAN"]},
 			{name: "VICTORIA ISLAND", value: "84,630", alt: ["VICTORIA ISLAND"]},
