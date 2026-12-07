@@ -1,53 +1,118 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta charset="UTF-8">
-        <title>TopTen</title>
-    <style>
-        body{font-family:Georgia, 'Times New Roman', Times, serif;max-width:480px;margin:auto;padding:16px} 
-        body{text-transform: uppercase;}  
-        .slot{display:flex;justify-content:space-between;padding:10px;margin:4px 0;border:1px solid #888;border-radius:8px}
-        .hit{background:#c8f0d0;color:#000}
-        .miss{background:#f6c8c8;color:#000}
-        header {
-            background-color: #154456;
-            color: white;
-            text-align: center;
-            padding: 20px;
-            font-family: Georgia, 'Times New Roman', Times, serif;
-            font-size: 2em;
-            border-bottom: 4px solid #0a1d25;
-        }
-        input[type="text"] {
-            padding: 10px;
-            font-size: 16px;
-            border: 2px solid #154456;
-            border-radius: 8px;
-            outline: none;}
-            button {
-                padding: 10px 20px;
-                font-size: 16px;
-                background-color: #154456;
-                color: white;
-                border: none;
-                border-radius: 8px;
-                cursor: pointer;}
-    </style></head>
-    <body style="background-color: #75adc0">
-        <header>TopTen</header>
-        <h2 id="title"></h2>
-        <div id="list"></div>
-        <input type="text" id="guess" placeholder="Type a guess..." autocomplete="off">
-        <button id="go">Guess</button>
-        <p id="info"></p>
-    </body>
-</html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TopTen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#08202a; --deep:#0f3646; --teal:#154456; --sky:#75adc0;
+  --gold:#ffc83d; --mint:#6ee7a8; --coral:#ff6b6b; --text:#eaf6fa;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; min-height:100vh; color:var(--text);
+  font-family:'DM Sans',system-ui,sans-serif; text-transform:uppercase; letter-spacing:.04em;
+  background:
+    radial-gradient(circle at 20% -10%, #1d5a70 0%, transparent 50%),
+    radial-gradient(circle at 100% 110%, #1a4b5e 0%, transparent 45%),
+    var(--ink);
+}
+main{max-width:480px; margin:auto; padding:20px 16px 40px}
+
+header{text-align:center; padding:8px 0 18px}
+header h1{
+  margin:0; font-family:'Anton',Impact,sans-serif; font-weight:400;
+  font-size:4.2rem; line-height:1; letter-spacing:.02em;
+  color:var(--gold); text-shadow:0 4px 0 #b3861a, 0 10px 24px rgba(0,0,0,.45);
+}
+header h1 span{color:var(--text); text-shadow:0 4px 0 var(--teal), 0 10px 24px rgba(0,0,0,.45)}
+
+#title{
+  margin:0 0 18px; text-align:center; font-size:1.05rem; font-weight:700;
+  color:var(--sky); letter-spacing:.08em;
+}
+
+#list{display:grid; gap:8px; margin-bottom:20px}
+.slot{
+  display:grid; grid-template-columns:44px 1fr auto; align-items:center; gap:12px;
+  padding:10px 14px 10px 10px; border-radius:12px; min-height:52px;
+  background:var(--deep); border:1px solid rgba(117,173,192,.25);
+  font-weight:700;
+}
+.rank{
+  font-family:'Anton',Impact,sans-serif; font-size:1.5rem; text-align:center;
+  color:var(--sky); opacity:.8;
+}
+.name{overflow-wrap:anywhere}
+.value{font-size:.85rem; color:var(--sky)}
+.slot.hidden .name{
+  height:10px; border-radius:5px; width:60%;
+  background:repeating-linear-gradient(90deg, rgba(117,173,192,.25) 0 10px, transparent 10px 16px);
+}
+.slot.hit{background:linear-gradient(90deg,#1c6b4c,#238a60); border-color:var(--mint); color:#fff}
+.slot.hit .rank{color:var(--gold); opacity:1}
+.slot.hit .value{color:var(--mint)}
+.slot.miss{background:#3a1d26; border-color:rgba(255,107,107,.45); color:#ffd7d7}
+.slot.miss .rank{color:var(--coral)}
+.slot.miss .value{color:#ff9d9d}
+.slot:nth-child(1).hit .rank{font-size:1.9rem}
+.slot.pop{animation:pop .45s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{0%{transform:scale(.9);filter:brightness(2)}100%{transform:scale(1);filter:none}}
+
+.entry{display:flex; gap:8px}
+input[type="text"]{
+  flex:1; min-width:0; padding:14px; font:inherit; font-size:16px; color:var(--text);
+  background:var(--deep); border:2px solid var(--teal); border-radius:12px; outline:none;
+  text-transform:uppercase; letter-spacing:.04em;
+}
+input[type="text"]::placeholder{color:#6f9aaa}
+input[type="text"]:focus{border-color:var(--gold)}
+button{
+  padding:14px 22px; font:inherit; font-size:16px; font-weight:700; letter-spacing:.06em;
+  background:var(--gold); color:var(--ink); border:none; border-radius:12px; cursor:pointer;
+  box-shadow:0 4px 0 #b3861a; transition:transform .08s, box-shadow .08s;
+}
+button:hover{filter:brightness(1.06)}
+button:active{transform:translateY(3px); box-shadow:0 1px 0 #b3861a}
+button:focus-visible,input:focus-visible{outline:3px solid var(--sky); outline-offset:2px}
+.entry.shake{animation:shake .35s}
+@keyframes shake{20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+
+#strikes{display:flex; justify-content:center; gap:10px; margin-top:20px}
+.pip{
+  width:22px; height:22px; border-radius:50%;
+  border:2px solid var(--sky); background:transparent; transition:background .2s, border-color .2s, transform .2s;
+}
+.pip.on{background:var(--coral); border-color:var(--coral); transform:scale(1.1)}
+
+#info{text-align:center; margin:14px 0 0; font-weight:700; color:var(--sky); min-height:1.4em}
+
+@media (prefers-reduced-motion:reduce){
+  .slot.pop,.entry.shake{animation:none}
+}
+</style>
+</head>
+<body>
+<main>
+  <header><h1>Top<span>Ten</span></h1></header>
+  <h2 id="title"></h2>
+  <div id="list"></div>
+  <div class="entry" id="entry">
+    <input type="text" id="guess" placeholder="Type a guess..." autocomplete="off">
+    <button id="go">Guess</button>
+  </div>
+  <div id="strikes" aria-hidden="true"></div>
+  <p id="info" aria-live="polite"></p>
+</main>
 
 <script type="module">
 import {DAYS} from "./list.js";
 const MAX_STRIKES = 5;
-const norm = s => s.toUpperCase().trim()
+const norm = s => s.toUpperCase().trim();
 const $ = id => document.getElementById(id);
 
 const day0 = new Date();
@@ -58,20 +123,46 @@ const today = day0.getFullYear() + "-" +
 const keys = Object.keys(DAYS).sort();
 const day = DAYS[today] || DAYS[keys[keys.length - 1]];
 
-let found = new Set(), tried = new Set(), strikes = 0, over = false
+let found = new Set(), tried = new Set(), strikes = 0, over = false, justFound = -1;
+
+function el(tag, cls, text) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined) e.textContent = text;
+    return e;
+}
 
 function draw() {
     $("list").innerHTML = "";
     day.items.forEach((item, pos) => {
-        const d = document.createElement("div");
         const show = found.has(pos) || over;
-        d.className = "slot" + (found.has(pos) ? " hit" : over ? " miss": "");
-        d.textContent = (pos + 1) + ". " + (show ? item.name  + " (" + item.value + ")" : "???");
+        const d = el("div", "slot" +
+            (found.has(pos) ? " hit" : over ? " miss" : " hidden") +
+            (pos === justFound ? " pop" : ""));
+        d.append(el("span", "rank", pos + 1));
+        d.append(el("span", "name", show ? item.name : ""));
+        d.append(el("span", "value", show ? item.value : ""));
         $("list").append(d);
     });
-    $("info").textContent = over
-        ? (found.size === day.items.length ? "Congratulations!" : "Game over: " + found.size + "/" + day.items.length)
-        : "Strikes: " + strikes + "/" + MAX_STRIKES;
+    $("strikes").innerHTML = "";
+    for (let i = 0; i < MAX_STRIKES; i++) {
+        $("strikes").append(el("span", "pip" + (i < strikes ? " on" : "")));
+    }
+    if (over) {
+        $("info").textContent = found.size === day.items.length
+            ? "Congratulations!"
+            : "Game over: " + found.size + "/" + day.items.length;
+    } else {
+        $("info").textContent = "Strikes: " + strikes + "/" + MAX_STRIKES;
+    }
+    justFound = -1;
+}
+
+function shake() {
+    const e = $("entry");
+    e.classList.remove("shake");
+    void e.offsetWidth;
+    e.classList.add("shake");
 }
 
 function guess() {
@@ -81,19 +172,21 @@ function guess() {
     $("guess").focus();
     if (!g) return;
     if (tried.has(g)) {
-        $("info").textContent = "Already guessed that. Strikes: " + strikes + "/" + MAX_STRIKES
+        $("info").textContent = "Already guessed that. Strikes: " + strikes + "/" + MAX_STRIKES;
+        shake();
         return;
     }
     tried.add(g);
-    const n = day.items.findIndex(item => [item.name, ...(item.alt || [])].some(a => norm(a) === g))
-    if (n >= 0) found.add(n); else strikes++;
+    const n = day.items.findIndex(item => [item.name, ...(item.alt || [])].some(a => norm(a) === g));
+    if (n >= 0) { found.add(n); justFound = n; } else { strikes++; shake(); }
     if (found.size === day.items.length || strikes >= MAX_STRIKES) over = true;
     draw();
 }
 
 $("title").textContent = day.title;
 $("go").onclick = guess;
-$("guess").onkeydown = e => {if (e.key === "Enter") guess(); };
+$("guess").onkeydown = e => { if (e.key === "Enter") guess(); };
 draw();
 </script>
-</body></html>
+</body>
+</html>
