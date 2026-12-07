@@ -1,7 +1,8 @@
+on:
+  push:
+    branches: [master]
 jobs:
   purge-jsdelivr-cache:
-    runs-on: ubuntu-20.04
+    runs-on: ubuntu-latest
     steps:
-      - uses: egad13/purge-jsdelivr-cache@v1
-        with:
-          url: https://cdn.jsdelivr.net/gh/EvokerKing/favatle@master/list.js
+      - run: curl -s https://purge.jsdelivr.net/gh/EvokerKing/favatle@master/list.js
