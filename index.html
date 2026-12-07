@@ -369,7 +369,9 @@ const today =
   String(day0.getMonth()+1).padStart(2,"0") + "-" +
   String(day0.getDate()).padStart(2,"0");
 
-const keys = Object.keys(DAYS).sort();
+const keys = Object.keys(DAYS)
+  .filter(date => date <= today)
+  .sort();
 
 let currentDate = DAYS[today] ? today : keys[keys.length-1];
 
