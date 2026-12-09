@@ -225,18 +225,18 @@ export const DAYS = {
 		]
 	},
 	"2026-12-09": {
-		title: "TOP 10 CURRENT LARGEST COUNTRIES BY LAND AREA",
+		title: "TOP 10 LARGEST PROGRAMS AT GCIT BY ESTIMATED NUMBER OF STUDENTS ENROLLED",
 		items: [
-			{name: "RUSSIA", value: "17,098,242KM²", alt: ["RUSIA"]},
-			{name: "CANADA", value: "9,984,670KM²", alt: ["CANADIA", "KANADA", "CANDANA"]},
-			{name: "CHINA", value: "9,596,960KM²", alt: [""]},
-			{name: "UNITED STATES", value: "9,372,610KM²", alt: ["USA", "US", "U.S.A.", "U.S.A", "U.S.", "U.S", "UNITED STATES OF AMERICA"]},
-			{name: "BRAZIL", value: "8,515,770KM²", alt: ["BRASIL"]},
-			{name: "AUSTRALIA", value: "7,741,220KM²", alt: [""]},
-			{name: "INDIA", value: "3,287,263KM²", alt: [""]},
-			{name: "ARGENTINA", value: "2,780,400KM²", alt: ["ARGENTINIA"]},
-			{name: "KAZAKHSTAN", value: "2,724,900KM²", alt: ["KAZAKSTAN", "KHAZAKSTAN", "KHAZAKHSTAN", "KAZHAKSTAN"]},
-			{name: "ALGERIA", value: "2,381,740KM²", alt: [""]},
+			{name: "ENGINEERING", value: "~305", alt: ["ENGINERING", "ENGENEERING"]},
+			{name: "HEALTH SCIENCES", value: "~280", alt: ["HEALTH", "DOCTOR", "HEALTH SCI"]},
+			{name: "COSMETOLOGY", value: "~200", alt: ["BEAUTY", "COSMOTOLOGY"]},
+			{name: "BUSINESS", value: "~108", alt: ["FINANCE", "BUSNESS", "BUISNESS"]},
+			{name: "CULINARY", value: "~100", alt: ["COOKING"]},
+			{name: "DRAMA", value: "~96", alt: ["ACTING", "PERFORMING ARTS"]},
+			{name: "COMPUTER SCIENCE", value: "~96", alt: ["COMPUTER SCI", "COMP SCI"]},
+			{name: "BAKING", value: "~88", alt: ["PASTRY ARTS"]},
+			{name: "DIGITAL MEDIA", value: "~82", alt: ["DM", "GRAPHIC ART"]},
+			{name: "AUTOMOTIVE", value: "~75", alt: ["AUTO", "TRANSPORTATION"]},
 		]
 	},
 	"2026-12-10": {
