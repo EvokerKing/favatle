@@ -228,15 +228,15 @@ export const DAYS = {
 		title: "TOP 10 LARGEST PROGRAMS AT GCIT BY ESTIMATED NUMBER OF STUDENTS ENROLLED",
 		items: [
 			{name: "ENGINEERING", value: "~305", alt: ["ENGINERING", "ENGENEERING"]},
-			{name: "HEALTH SCIENCES", value: "~280", alt: ["HEALTH", "DOCTOR", "HEALTH SCI"]},
+			{name: "HEALTH SCIENCES", value: "~280", alt: ["HEALTH", "DOCTOR", "HEALTH SCI", "HEALTH SCIENCE", "ALLIED HEALTH"]},
 			{name: "COSMETOLOGY", value: "~200", alt: ["BEAUTY", "COSMOTOLOGY"]},
 			{name: "BUSINESS", value: "~108", alt: ["FINANCE", "BUSNESS", "BUISNESS"]},
-			{name: "CULINARY", value: "~100", alt: ["COOKING"]},
+			{name: "CULINARY", value: "~100", alt: ["COOKING", "CULINARY ARTS"]},
 			{name: "DRAMA", value: "~96", alt: ["ACTING", "PERFORMING ARTS"]},
-			{name: "COMPUTER SCIENCE", value: "~96", alt: ["COMPUTER SCI", "COMP SCI"]},
-			{name: "BAKING", value: "~88", alt: ["PASTRY ARTS"]},
-			{name: "DIGITAL MEDIA", value: "~82", alt: ["DM", "GRAPHIC ART"]},
-			{name: "AUTOMOTIVE", value: "~75", alt: ["AUTO", "TRANSPORTATION"]},
+			{name: "COMPUTER SCIENCE", value: "~96", alt: ["COMPUTER SCI", "COMP SCI", "COMPUTER SCIENCES"]},
+			{name: "BAKING", value: "~88", alt: ["PASTRY ARTS", "BAKING ARTS"]},
+			{name: "DIGITAL MEDIA", value: "~82", alt: ["DM", "GRAPHIC ART", "VIDEO PRODUCTION"]},
+			{name: "AUTOMOTIVE", value: "~75", alt: ["AUTO", "TRANSPORTATION", "AUTOMOTIVE TECHNOLOGY"]},
 		]
 	},
 	"2026-12-10": {
