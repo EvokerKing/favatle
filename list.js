@@ -453,7 +453,7 @@ export const DAYS = {
 		title: "TOP 10 MOST SPOKEN LANGUAGES IN THE US (BY TOTAL SPEAKERS OVER THE AGE OF 5 IN 2025)",
 		items: [
 			{name: "ENGLISH", value: "247.7M", alt: [""]},
-			{name: "SPANISH", value: "44.9M, alt: [""]},
+			{name: "SPANISH", value: "44.9M", alt: [""]},
 			{name: "CHINESE", value: "3.7M", alt: [""]},
 			{name: "TAGALOG", value: "1.9M", alt: ["FILIPINO"]},
 			{name: "VIETNAMESE", value: "1.6M", alt: [""]},
